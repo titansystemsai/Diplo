@@ -101,7 +101,7 @@
   /* team */
   .team{border-top:1px solid var(--hairline-soft);}
   .team .lede{max-width:620px;margin:20px 0 0;}
-  .team-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:62px;}
+  .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:62px;}
   .member{display:flex;flex-direction:column;}
   /* the card is a button so the bio dialog is reachable by keyboard; strip the
      UA button styling back to nothing and rebuild it as a plain block */
@@ -110,10 +110,7 @@
   .card .frame{position:relative;flex:none;overflow:hidden;background:var(--ink-2);border:1px solid var(--hairline-soft);aspect-ratio:3/4;display:block;}
   .card .frame::before{content:"";position:absolute;z-index:3;top:-1px;left:-1px;width:16px;height:16px;border-top:2px solid var(--champ);border-left:2px solid var(--champ);transition:width .35s ease,height .35s ease;}
   .card .frame::after{content:"";position:absolute;z-index:2;inset:0;pointer-events:none;background:linear-gradient(rgba(8,9,11,0) 55%,rgba(8,9,11,.34));}
-  .card img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform .6s ease;}
-  /* a member without a portrait gets a monogram in the same frame */
-  .card .initials{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:600;font-size:clamp(34px,4vw,52px);letter-spacing:.12em;color:var(--champ);opacity:.55;}
-  button.card:hover img,button.card:focus-visible img{transform:scale(1.03);}
+  .card img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform .6s ease;}  button.card:hover img,button.card:focus-visible img{transform:scale(1.03);}
   button.card:hover .frame,button.card:focus-visible .frame{border-color:rgba(201,191,174,.35);}
   button.card:hover .frame::before,button.card:focus-visible .frame::before{width:26px;height:26px;}
   button.card:focus{outline:none;}
@@ -142,7 +139,6 @@
   .bio-close{position:absolute;top:16px;right:18px;background:none;border:none;padding:6px 10px;font:400 26px/1 var(--sans);color:var(--stone);cursor:pointer;transition:color .2s;}
   .bio-close:hover{color:var(--champ-bright);}
   .bio-close:focus-visible{outline:2px solid var(--champ);outline-offset:2px;color:var(--champ-bright);}
-  @media(max-width:1180px){.team-grid{grid-template-columns:repeat(3,1fr);gap:26px;}}
   @media(max-width:640px){.bio-inner{padding:38px 24px 32px;}}
 
   /* stats */
@@ -353,15 +349,6 @@
           <span class="more">Read bio</span>
         </button>
         <template><p>Abdulkader Jalloul is the Founder of DIPLO and a Project Management student at the University of Adelaide, with a strong interest in Australia's defence industry, complex project environments, and capability development.</p><p>He founded DIPLO after recognising a gap between university education and the practical expectations students encounter when entering industry. His focus is on creating opportunities for students to engage directly with defence organisations, develop greater industry awareness, and build the professional capabilities needed to contribute effectively in complex environments.</p><p>As Founder, Abdulkader leads DIPLO's strategic direction, industry and university engagement, and development of new partnerships and initiatives. His goal is to build a platform that brings students and industry closer together while strengthening the pathway for emerging talent into Australia's defence sector.</p></template>
-      </article>
-      <article class="member">
-        <button class="card" type="button" aria-haspopup="dialog">
-          <span class="frame"><span class="initials" aria-hidden="true">AO</span></span>
-          <span class="name">Ahmad Ouban</span>
-          <span class="role">Director of Construction &amp; Infrastructure Engagement</span>
-          <span class="more">Read bio</span>
-        </button>
-        <template><p>Ahmad Ouban is the Director of Construction and Infrastructure Engagement at DIPLO and a final year Project Management student at the University of Adelaide, bringing hands-on experience from his family's commercial design-and-build firm in Adelaide.</p><p>Ahmad joined DIPLO after seeing first-hand how difficult it is for students to gain genuine construction experience, and how far ahead it puts graduates who have already worked within industry before finishing their studies. Ahmad's focus is on connecting students with the construction and infrastructure side of Australia's defence sector, one of the country's most significant growth industries, backed by sustained government investment and delivered through a mix of government-managed projects and private contracts with major national and international companies. This variety exposes students to different delivery models and stakeholder relationships, from government project teams to tier-one contractors and specialist subcontractors, building a well-rounded understanding of how large-scale infrastructure gets delivered.</p><p>As Director of Construction and Infrastructure Engagement, Ahmad leads DIPLO's engagement with construction and infrastructure partners, drawing on his own industry background to create direct pathways for student involvement, whether through site exposure, project shadowing, or structured placements with partner organisations, helping students step into the defence sector with real industry experience already behind them.</p></template>
       </article>
       <article class="member">
         <button class="card" type="button" aria-haspopup="dialog">
