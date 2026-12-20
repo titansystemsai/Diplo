@@ -108,6 +108,8 @@
   .card .frame::before{content:"";position:absolute;z-index:3;top:-1px;left:-1px;width:16px;height:16px;border-top:2px solid var(--champ);border-left:2px solid var(--champ);transition:width .35s ease,height .35s ease;}
   .card .frame::after{content:"";position:absolute;z-index:2;inset:0;pointer-events:none;background:linear-gradient(rgba(8,9,11,0) 55%,rgba(8,9,11,.34));}
   .card img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform .6s ease;}
+  /* a member without a portrait gets a monogram in the same frame */
+  .card .initials{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:600;font-size:clamp(34px,4vw,52px);letter-spacing:.12em;color:var(--champ);opacity:.55;}
   button.card:hover img,button.card:focus-visible img{transform:scale(1.03);}
   button.card:hover .frame,button.card:focus-visible .frame{border-color:rgba(201,191,174,.35);}
   button.card:hover .frame::before,button.card:focus-visible .frame::before{width:26px;height:26px;}
@@ -351,7 +353,7 @@
       </article>
       <article class="member">
         <button class="card" type="button" aria-haspopup="dialog">
-          <span class="frame"><img src="data:image/jpeg;base64,@@TEAM5@@" alt="Ahmad Ouban"></span>
+          <span class="frame"><span class="initials" aria-hidden="true">AO</span></span>
           <span class="name">Ahmad Ouban</span>
           <span class="role">Director of Construction &amp; Infrastructure Engagement</span>
           <span class="more">Read bio</span>

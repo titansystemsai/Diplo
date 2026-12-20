@@ -39,7 +39,6 @@ $tokens = @{
     'TEAM2'   = 'team-2.jpg'
     'TEAM3'   = 'team-3.jpg'
     'TEAM4'   = 'team-4.jpg'
-    'TEAM5'   = 'team-5.jpg'
 }
 
 function Convert-ToBase64 {
